@@ -7,7 +7,7 @@
       "account": "forebay"
     }
   ],
-  "description": "Converts OpenAI's wire format to and from the neutral message format.",
+  "description": "Old Java code that converts OpenAI's message format to and from a neutral one; it is being replaced.",
   "topics": [
     "ai",
     "ai-proxy",
