@@ -24,7 +24,6 @@
   "ignoredHighlightLanguages": [
     "mermaid"
   ],
-  "sourceLinkTemplate": "https://github.com/intisy-ai/openai-translator/blob/{gitRevision}/{path}#L{line}",
   "tsconfig": "./tsconfig.json",
   "intentionallyNotExported": [
     "__module"
