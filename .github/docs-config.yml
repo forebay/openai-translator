@@ -1,6 +1,7 @@
 kind: generic
-description: OpenAI wire-format translator for the forebay AI-proxy ecosystem.
-badges:
-  - npm-version
-  - npm-downloads
-  - build
+description: "Old Java code that converts OpenAI's message format to and from a neutral one; it is being replaced."
+sections:
+  - title
+  - description
+  - content
+  - license-badge

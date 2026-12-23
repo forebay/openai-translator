@@ -1,7 +1,7 @@
 {
   "name": "openai-translator",
   "version": "1.3.0",
-  "description": "OpenAI wire-format translator for the forebay AI-proxy ecosystem.",
+  "description": "Old Java code that converts OpenAI's message format to and from a neutral one; it is being replaced.",
   "type": "module",
   "main": "dist/index.js",
   "license": "MIT",
