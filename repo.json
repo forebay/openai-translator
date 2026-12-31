@@ -1,5 +1,5 @@
 {
-  "format": 3,
+  "format": 4,
   "name": "openai-translator",
   "homes": [
     {
@@ -23,7 +23,10 @@
     {
       "id": "git:db22cf016187d41a7d0d0849c3f029b4f5151700",
       "at": [
-        "github:1497760831"
+        {
+          "url": "https://github.com/intisy/standards.git",
+          "number": "github:1497760831"
+        }
       ],
       "standards": [
         {
